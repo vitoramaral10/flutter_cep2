@@ -16,6 +16,7 @@ dependencies:
   flutter_cep2:
     path: ../
     version: 1.4.0
+  material_ui: ^1.14.0
   url_launcher: ^6.3.3
 
 dev_dependencies:
